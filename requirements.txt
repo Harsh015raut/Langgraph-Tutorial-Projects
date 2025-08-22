@@ -1,0 +1,8 @@
+langchain
+langgraph
+langchain-openai
+dotenv
+ipykernel
+langchain-core
+streamlit
+langgraph-checkpoint-sqlite
