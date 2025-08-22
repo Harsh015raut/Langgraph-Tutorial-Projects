@@ -68,14 +68,6 @@ Langgraph/
 
 ---
 
-## 🖼️ Screenshots
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/674621/230751303-9c7c9c8e-6b7c-4b8a-9b8e-2b8e2e2e2e2e.png" width="600" alt="LangGraph Workflow Example"/>
-  <br>
-  <i>Sample LangGraph workflow visualization (replace with your own screenshots!)</i>
-</p>
-
 ---
 
 ## ⚡ Quickstart
